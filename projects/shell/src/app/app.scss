@@ -1,0 +1,20 @@
+// projects/shell/src/app/app.scss
+.movie-grid-row {
+  display: grid !important; // Forces the layout compiler to override any block element behaviors
+  
+  // Creates a highly responsive grid row that automatically arranges components side-by-side
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); 
+  
+  gap: 24px;         // Adds spacing between cards
+  padding: 20px;
+  width: 100%;       // Ensures the grid takes up the full browser screen width
+  box-sizing: border-box;
+}
+
+.category-title {
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 20px 0 10px 20px;
+}

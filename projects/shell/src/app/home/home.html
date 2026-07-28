@@ -1,0 +1,18 @@
+
+<mat-grid-list cols="7" rowHeight="480px" gutterSize="24px" class="movie-grid-container">
+  
+  @for (item of homeMoviesList(); track item.id) {
+    <!-- Wrap each movie card item inside a mat-grid-tile element -->
+    <mat-grid-tile>
+      <app-shell-movie-card 
+        [movie]="item" 
+        (watchNow)="playVideo(item.id)" 
+        style="width: 100%; height: 100%;" />
+    </mat-grid-tile>
+  } @empty {
+    <p style="color: #aaa; padding: 20px;">No movies found in this collection.</p>
+  }
+
+</mat-grid-list>
+
+  

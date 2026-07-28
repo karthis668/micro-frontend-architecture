@@ -1,0 +1,19 @@
+// projects/shell/src/app/movie-card/movie-card.component.scss
+:host {
+  display: block; // 🔴 CRITICAL: Tells the parent grid how to compute this card's bounding boundaries
+  width: 100%;
+}
+
+.movie-card {
+  width: 100%;    // Let the parent grid control the actual box dimensions
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  
+  img {
+    width: 100%;
+    height: 360px;
+    object-fit: fill !important; // Prevents the image from squeezing vertically
+  }
+}

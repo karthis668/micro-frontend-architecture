@@ -1,0 +1,23 @@
+<!-- projects/shell/src/app/movie-card/movie-card.component.html -->
+@if (isImageValid()) {
+  <mat-card class="movie-card">
+    
+    <!-- 🔴 Listen to the error event to trigger your logic -->
+    <img mat-card-image 
+         [src]="movie().posterURL" 
+         [alt]="movie().title + ' Poster'" 
+         (error)="handleImageError()" 
+         class="movie-poster">
+    
+    <mat-card-content class="movie-info">
+      <!-- This will now be safely hidden along with the broken image -->
+      <h3 class="movie-title">{{ movie().title }}</h3>
+    </mat-card-content>
+
+    <mat-card-actions class="movie-actions">
+      <button mat-flat-button color="primary" (click)="onWatch()">
+        <mat-icon>play_arrow</mat-icon> Watch Now
+      </button>
+    </mat-card-actions>
+  </mat-card>
+}
