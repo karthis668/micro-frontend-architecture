@@ -60,3 +60,6 @@ For more information on using the Angular CLI, including detailed command refere
 
 <img width="2545" height="1401" alt="image" src="https://github.com/user-attachments/assets/82893324-c63f-444c-87db-9fb069bdd11c" />
 
+<img width="2560" height="1403" alt="image" src="https://github.com/user-attachments/assets/62ee64e7-2bc3-4fb8-aab3-3edf84957765" />
+
+
