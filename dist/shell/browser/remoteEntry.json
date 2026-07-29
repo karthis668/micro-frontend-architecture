@@ -1,0 +1,240 @@
+{
+  "$version": "v4",
+  "name": "shell",
+  "shared": [
+    {
+      "packageName": "@angular/cdk/a11y",
+      "outFileName": "_angular_cdk_a11y.fVk34a4zSX-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_cdk"
+    },
+    {
+      "packageName": "@angular/cdk/bidi",
+      "outFileName": "_angular_cdk_bidi.yj35lsH6my-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_cdk"
+    },
+    {
+      "packageName": "@angular/cdk/coercion",
+      "outFileName": "_angular_cdk_coercion.8oP8gp1BPS-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_cdk"
+    },
+    {
+      "packageName": "@angular/cdk/layout",
+      "outFileName": "_angular_cdk_layout._lToE7Z5yq-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_cdk"
+    },
+    {
+      "packageName": "@angular/cdk/platform",
+      "outFileName": "_angular_cdk_platform.Tpn-JnUxDg-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_cdk"
+    },
+    {
+      "packageName": "@angular/cdk/private",
+      "outFileName": "_angular_cdk_private.1_kWjZehZu-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_cdk"
+    },
+    {
+      "packageName": "@angular/common",
+      "outFileName": "_angular_common.qC18-scpxO-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_common"
+    },
+    {
+      "packageName": "@angular/common/http",
+      "outFileName": "_angular_common_http.kJXM_iIvM_-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_common"
+    },
+    {
+      "packageName": "@angular/material/button",
+      "outFileName": "_angular_material_button.GR5fBrFV3O-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_material"
+    },
+    {
+      "packageName": "@angular/material/card",
+      "outFileName": "_angular_material_card.EIerQUduV_-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_material"
+    },
+    {
+      "packageName": "@angular/material/icon",
+      "outFileName": "_angular_material_icon.ttfzoY7p0c-dev.js",
+      "requiredVersion": "^22.0.6",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.6",
+      "bundle": "browser-angular_material"
+    },
+    {
+      "packageName": "@angular/platform-browser",
+      "outFileName": "_angular_platform_browser.-CWQ2_3qXU-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_platform_browser"
+    },
+    {
+      "packageName": "rxjs",
+      "outFileName": "rxjs.LRua-OwRcj-dev.js",
+      "requiredVersion": "~7.8.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "7.8.2",
+      "bundle": "browser-rxjs"
+    },
+    {
+      "packageName": "rxjs/operators",
+      "outFileName": "rxjs_operators.xWG8MHaBvy-dev.js",
+      "requiredVersion": "~7.8.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "7.8.2",
+      "bundle": "browser-rxjs"
+    },
+    {
+      "packageName": "tslib",
+      "outFileName": "tslib.taOONWaDhI-dev.js",
+      "requiredVersion": "^2.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "2.8.1",
+      "bundle": "browser-tslib"
+    },
+    {
+      "packageName": "@angular/core",
+      "outFileName": "_angular_core.olJ2e50hOg-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_core"
+    },
+    {
+      "packageName": "@angular/core/event-dispatch-contract.min.js",
+      "outFileName": "_angular_core_event_dispatch_contract_min_js.icSgsoTS67-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_core"
+    },
+    {
+      "packageName": "@angular/core/primitives/di",
+      "outFileName": "_angular_core_primitives_di.cHZWPngbz8-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_core"
+    },
+    {
+      "packageName": "@angular/core/primitives/event-dispatch",
+      "outFileName": "_angular_core_primitives_event_dispatch.hp6M_4kJ9C-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_core"
+    },
+    {
+      "packageName": "@angular/core/primitives/signals",
+      "outFileName": "_angular_core_primitives_signals.RSIafEOvoB-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_core"
+    },
+    {
+      "packageName": "@angular/core/rxjs-interop",
+      "outFileName": "_angular_core_rxjs_interop._legolmxZg-dev.js",
+      "requiredVersion": "^22.0.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.0.8",
+      "bundle": "browser-angular_core"
+    }
+  ],
+  "exposes": [
+    {
+      "key": "./MovieCard",
+      "outFileName": "MovieCard.js",
+      "dev": {
+        "entryPoint": "/Users/karthis/Desktop/Projects/MFE/angular-mfe-native-federation/projects/shell/src/app/movie-card/movie-card.ts"
+      }
+    },
+    {
+      "key": "./MovieApi",
+      "outFileName": "MovieApi.js",
+      "dev": {
+        "entryPoint": "/Users/karthis/Desktop/Projects/MFE/angular-mfe-native-federation/projects/shell/src/app/services/movie-api.ts"
+      }
+    }
+  ],
+  "buildNotificationsEndpoint": "/@angular-architects/native-federation:build-notifications",
+  "chunks": {
+    "browser-angular_cdk": [
+      "chunk-KEMGX7ES.js",
+      "chunk-ILTNL46Q.js",
+      "chunk-G7PURZ4K.js",
+      "chunk-62TR4Z4U.js",
+      "chunk-MPEL5ETD.js",
+      "chunk-RXTNV6CF.js",
+      "chunk-VUJOFXKG.js"
+    ],
+    "browser-angular_common": [
+      "chunk-GUWZH5KR.js"
+    ],
+    "browser-angular_material": [
+      "chunk-VUJOFXKG.js"
+    ],
+    "browser-rxjs": [
+      "chunk-BBYK5H6S.js"
+    ],
+    "browser-angular_core": [
+      "chunk-SGZI3AM5.js",
+      "chunk-FJ4G4OPR.js",
+      "chunk-O7Z3SRG5.js",
+      "chunk-I4HZWODV.js",
+      "chunk-FMGVFGPW.js"
+    ],
+    "mapping-or-exposed": []
+  }
+}

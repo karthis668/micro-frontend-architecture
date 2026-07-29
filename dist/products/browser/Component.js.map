@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../projects/products/src/app/app.ts", "../../../projects/products/src/app/app.html"],
+  "sourcesContent": ["import { Component, signal } from '@angular/core';\nimport { RouterOutlet } from '@angular/router';\nimport { MatCardModule } from '@angular/material/card';\n\n@Component({\n  selector: 'app-products-root',\n  imports: [MatCardModule],\n  templateUrl: './app.html',\n  styleUrl: './app.scss',\n})\nexport class App {\n  protected readonly title = signal('products');\n}\n", "<mat-card appearance=\"outlined\">\n      <mat-card-content>Products App</mat-card-content>\n    </mat-card>"],
+  "mappings": ";AAAA,SAAS,WAAW,cAAc;AAElC,SAAS,qBAAqB;;;AAQxB,IAAO,MAAP,MAAO,KAAG;EACK,QAAQ;IAAO;;;;;;;qCADvB,MAAG;EAAA;4EAAH,MAAG,WAAA,CAAA,CAAA,mBAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,QAAA,CAAA,CAAA,cAAA,UAAA,CAAA,GAAA,UAAA,SAAA,aAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACVhB,MAAA,4BAAA,GAAA,YAAA,CAAA,EAAgC,GAAA,kBAAA;AACR,MAAA,oBAAA,GAAA,cAAA;AAAY,MAAA,0BAAA,EAAmB;;oBDK3C,eAAa,YAAA,iBAAA,GAAA,eAAA,EAAA,CAAA;;;+EAIZ,KAAG,CAAA;UANf;uBACW,qBAAmB,SACpB,CAAC,aAAa,GAAC,UAAA,6GAAA,CAAA;;;;gFAIb,KAAG,EAAA,WAAA,OAAA,UAAA,oCAAA,YAAA,GAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

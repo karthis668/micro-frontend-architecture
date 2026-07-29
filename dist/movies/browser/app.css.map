@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["projects/movies/src/app/app.scss"],
+  "sourcesContent": ["// projects/shell/src/app/movie-card/movie-card.component.scss\n:host {\n  display: block; // 🔴 CRITICAL: Tells the parent grid how to compute this card's bounding boundaries\n  width: 100%;\n}\n\n.movie-card {\n  width: 100%;    // Let the parent grid control the actual box dimensions\n  background-color: #1a1a1a;\n  color: #ffffff;\n  border-radius: 8px;\n  overflow: hidden;\n  \n  img {\n    width: 100%;\n    height: 360px;\n    object-fit: fill !important; // Prevents the image from squeezing vertically\n  }\n}\n"],
+  "mappings": ";AACA;AACE,WAAA;AACA,SAAA;;AAGF,CAAA;AACE,SAAA;AACA,oBAAA;AACA,SAAA;AACA,iBAAA;AACA,YAAA;;AAEA,CAPF,WAOE;AACE,SAAA;AACA,UAAA;AACA,cAAA;;",
+  "names": []
+}

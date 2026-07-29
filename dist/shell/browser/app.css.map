@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["projects/shell/src/app/app.scss"],
+  "sourcesContent": ["// projects/shell/src/app/app.scss\n.movie-grid-row {\n  display: grid !important; // Forces the layout compiler to override any block element behaviors\n  \n  // Creates a highly responsive grid row that automatically arranges components side-by-side\n  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); \n  \n  gap: 24px;         // Adds spacing between cards\n  padding: 20px;\n  width: 100%;       // Ensures the grid takes up the full browser screen width\n  box-sizing: border-box;\n}\n\n.category-title {\n  color: #ffffff;\n  font-family: sans-serif;\n  font-size: 1.8rem;\n  font-weight: 700;\n  margin: 20px 0 10px 20px;\n}\n"],
+  "mappings": ";AACA,CAAA;AACE,WAAA;AAGA,yBAAA,OAAA,SAAA,EAAA,OAAA,KAAA,EAAA;AAEA,OAAA;AACA,WAAA;AACA,SAAA;AACA,cAAA;;AAGF,CAAA;AACE,SAAA;AACA,eAAA;AACA,aAAA;AACA,eAAA;AACA,UAAA,KAAA,EAAA,KAAA;;",
+  "names": []
+}

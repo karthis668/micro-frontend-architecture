@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../projects/shell/src/app/services/movie-api.ts"],
+  "sourcesContent": ["import { HttpClient } from '@angular/common/http';\nimport { inject, Service } from '@angular/core';\nimport { Observable } from 'rxjs';\nexport interface Movie {\n  id: number;\n  title: string;\n  posterURL: string;\n  imdbId: string;\n}\n@Service()\nexport class MovieApi {\n  private http = inject(HttpClient);\n  private baseUrl = 'https://api.sampleapis.com/movies';\n\n  getMoviesByCategory(category: string): Observable<Movie[]> {\n    console.log(`Fetching movies for category: ${category}`);\n    return this.http.get<Movie[]>(`${this.baseUrl}/${category}`);\n  }\n}\n"],
+  "mappings": ";AAAA,SAAS,kBAAkB;AAC3B,SAAS,QAAQ,eAAe;;AAS1B,IAAO,WAAP,MAAO,UAAQ;EACX,OAAO,OAAO,UAAU;EACxB,UAAU;EAElB,oBAAoB,UAAgB;AAClC,YAAQ,IAAI,iCAAiC,QAAQ,EAAE;AACvD,WAAO,KAAK,KAAK,IAAa,GAAG,KAAK,OAAO,IAAI,QAAQ,EAAE;EAC7D;;qCAPW,WAAQ;EAAA;4EAAR,WAAQ,SAAR,UAAQ,UAAA,CAAA;;;+EAAR,UAAQ,CAAA;UADpB;;;",
+  "names": []
+}

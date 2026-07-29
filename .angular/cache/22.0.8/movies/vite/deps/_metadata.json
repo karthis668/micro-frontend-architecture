@@ -1,0 +1,25 @@
+{
+  "hash": "b4b8b737",
+  "configHash": "0e034fef",
+  "lockfileHash": "eda23234",
+  "browserHash": "0cccccf4",
+  "optimized": {
+    "@angular-architects/native-federation": {
+      "src": "../../../../../../node_modules/@angular-architects/native-federation/src/index.js",
+      "file": "@angular-architects_native-federation.js",
+      "fileHash": "af8cff20",
+      "needsInterop": false
+    },
+    "es-module-shims": {
+      "src": "../../../../../../node_modules/es-module-shims/dist/es-module-shims.js",
+      "file": "es-module-shims.js",
+      "fileHash": "09e49c5c",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-GOMI4DH3": {
+      "file": "chunk-GOMI4DH3.js"
+    }
+  }
+}
